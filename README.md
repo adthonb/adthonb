@@ -1,5 +1,5 @@
 ## Solutions Architect / Senior DevOps & Platform Engineer
-**Hybrid Cloud (AWS & On-Prem) · Kubernetes · Backend Engineering · Healthcare Systems**
+**Hybrid Cloud · AWS specialist · Kubernetes · Cloud Security · Healthcare Systems · e-Commerce**
 
 🔮 Magic order to army of `Adth0n;` agents
 
@@ -7,7 +7,7 @@ I design, automate, and operate production infrastructure and internal developer
 
 ---
 
-### I Work on Healthcare Platform Architecture
+### I Work on Healthcare Platform
 
 Production microservices infrastructure powering Healthcare Information Systems across hybrid-cloud and on-premises Kubernetes clusters:
 
