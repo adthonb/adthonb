@@ -1,13 +1,13 @@
 ## Solutions Architect / Senior DevOps & Platform Engineer
-**Hybrid Cloud · AWS specialist · Kubernetes · Cloud Security · Healthcare Systems · e-Commerce**
+**Hybrid Cloud · AWS specialist · Kubernetes · Security · Healthcare Systems · E-commerce**
 
-🔮 Magic order to army of `Adth0n;`'s AI agents
+🔮 Magic order to army of `Adth0n;`'s AI agent
 
-I analyze, design, automate, and operate production AWS and K8s infrastructure. Applied an end-to-end AI-DLC. Mentor developers to follow best practices.
+I analyze, design, automate, and operate production AWS and K8s infrastructure. Implemented an end-to-end AI-DLC. Mentor developers to follow best practices.
 
 ---
 
-### I Work on Healthcare Platform
+### I work on Healthcare Platform
 
 Production microservices infrastructure powering Healthcare Information Systems across hybrid-cloud and on-premises Kubernetes clusters:
 
